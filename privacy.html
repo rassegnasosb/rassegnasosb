@@ -1,267 +1,264 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="it" data-l="it">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Informativa sulla privacy | Rassegna Senza Orario Senza Bandiera</title>
+<meta name="description" content="Informativa sulla privacy della Rassegna Senza Orario Senza Bandiera (GDPR): quali dati tratta il sito, perché, per quanto tempo e come esercitare i tuoi diritti.">
+<link rel="canonical" href="https://rassegnasosb.it/privacy.html">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<style>
+:root{--blu:#2f6fa3;--blu2:#4a93cc;--avorio:#f3ead7;--carta:#fffdf6;--stampa:#9a3f27;--ink:#1c2a30;--mut:#55656b;--line:#dccfb3;--nastro:rgba(214,190,140,.7);
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:"Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
+body{margin:0;background-color:var(--avorio);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .33 0 0 0 0 .18 0 0 0 .1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");color:var(--ink);font-family:var(--sans);font-size:1.03rem;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:var(--blu);text-underline-offset:.2em}a:hover{color:var(--stampa)}
+:focus-visible{outline:3px solid var(--stampa);outline-offset:3px;border-radius:4px}
+html[data-l="en"] .it{display:none!important}
+html:not([data-l="en"]) .en{display:none!important}
 
-  <title>Privacy Policy | Rassegna Senza Orario Senza Bandiera</title>
-  <meta name="description" content="Informativa privacy della Rassegna Senza Orario Senza Bandiera ai sensi del GDPR.">
+.hero{position:relative;color:#fff;text-align:center;padding:2rem 1.5rem 6rem;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='320' viewBox='0 0 700 320' fill='none' stroke='white' stroke-opacity='.17' stroke-width='1.6'%3E%3Cpath d='M0 70Q120 20 240 70T480 70T720 70'/%3E%3Cpath d='M0 120Q140 60 280 120T560 120T840 120'/%3E%3Cpath d='M0 170Q100 110 220 170T460 170T700 170'/%3E%3Cpath d='M0 220Q150 160 300 220T600 220T900 220'/%3E%3Cpath d='M0 270Q110 215 230 270T470 270T710 270'/%3E%3C/svg%3E"),radial-gradient(ellipse at 15% 100%,rgba(255,190,110,.4),transparent 55%),linear-gradient(160deg,var(--blu) 0%,var(--blu2) 100%);background-size:700px 320px,auto,auto;background-position:center bottom,0 0,0 0}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:44px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 44' preserveAspectRatio='none'%3E%3Cpath fill='%23f3ead7' d='M0 44V22l30 6 40-12 45 10 38-14 52 13 36-9 60 14 44-12 50 11 38-13 70 14 40-10 52 12 46-14 58 13 40-8 60 12 44-11 50 10 36-12 64 14 48-9 42 10V44z'/%3E%3C/svg%3E") bottom/100% 100% no-repeat}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;max-width:1100px;margin:0 auto 2.4rem}
+.bar a.back{color:#fff;text-decoration:none;font-weight:700;font-size:.92rem;border:1px solid rgba(255,255,255,.6);border-radius:99px;padding:.5rem 1rem}
+.bar a.back:hover{background:rgba(255,255,255,.18);color:#fff}
+.lang{display:flex;border:2px solid rgba(255,255,255,.7);border-radius:99px;overflow:hidden}
+.lang button{border:0;background:transparent;color:#fff;font:inherit;font-weight:800;font-size:.85rem;padding:.4rem .8rem;cursor:pointer}
+.lang button[aria-pressed="true"]{background:#fff;color:var(--blu)}
+.hero h1{margin:0 0 .5rem;font:700 clamp(2.2rem,6vw,3.8rem)/1.05 var(--serif);letter-spacing:-.03em;text-shadow:0 3px 20px rgba(0,0,0,.2)}
+.hero p{margin:0 auto;max-width:48ch;opacity:.95}
+.hero .rass{display:block;margin-top:1rem;font:italic 1.2rem var(--serif);color:#ffe9b8}
 
-  <style>
-    :root {
-      --blu: #5fa0d3;
-      --blu-profondo: #2f6fa3;
-      --sabbia: #fef9f3;
-      --accento: #a85c40;
-    }
-
-    body {
-      margin: 0;
-      font-family: system-ui, Arial, sans-serif;
-      background: var(--sabbia);
-      color: #222;
-      line-height: 1.7;
-    }
-
-    header {
-      background: linear-gradient(to bottom, var(--blu-profondo), var(--blu));
-      color: white;
-      padding: 2rem 1.5rem;
-      text-align: center;
-    }
-
-    h1 {
-      margin: 0;
-      font-size: 2rem;
-    }
-
-    .container {
-      max-width: 900px;
-      margin: auto;
-      padding: 2rem 1.5rem;
-    }
-
-    .box {
-      background: white;
-      padding: 2rem;
-      border-radius: 14px;
-      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
-    }
-
-    button {
-      margin: 1.5rem 0;
-      padding: 0.7rem 1.2rem;
-      border: none;
-      border-radius: 999px;
-      background: var(--blu-profondo);
-      color: white;
-      font-weight: 600;
-      cursor: pointer;
-      transition: 0.2s;
-    }
-
-    button:hover {
-      background: var(--blu);
-      transform: translateY(-2px);
-    }
-
-    h2 {
-      color: var(--blu-profondo);
-      margin-top: 1.5rem;
-    }
-
-    .small {
-      font-size: 0.95rem;
-      color: #444;
-    }
-
-    footer {
-      text-align: center;
-      padding: 2rem;
-      margin-top: 3rem;
-      border-top: 1px solid #ddd;
-      font-size: 0.9rem;
-    }
-
-    footer a {
-      color: var(--blu-profondo);
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    footer a:hover {
-      text-decoration: underline;
-    }
-  </style>
+main{max-width:820px;margin:-1.2rem auto 0;padding:0 1.25rem 2rem}
+.page{position:relative;background:var(--carta);border-radius:4px 16px 16px 4px;border-left:7px double rgba(154,63,39,.4);padding:clamp(1.5rem,4.5vw,3rem);box-shadow:0 1px 2px rgba(60,40,10,.1),0 22px 50px rgba(60,40,10,.14)}
+.page::before{content:"";position:absolute;top:-14px;left:50%;width:120px;height:30px;margin-left:-60px;background:var(--nastro);transform:rotate(-2deg);box-shadow:0 2px 5px rgba(60,40,10,.15)}
+.upd{color:var(--mut);font-size:.93rem;margin-top:0}
+.brief{background:#f6efdc;border-left:5px solid var(--stampa);border-radius:8px;padding:1.1rem 1.3rem;margin:1.6rem 0}
+.brief b{display:block;font:700 1.1rem var(--serif);margin-bottom:.3rem}
+.brief ul{margin:0;padding-left:1.2rem}
+nav.toc ol{columns:2;column-gap:2rem;padding-left:1.2rem;margin:.4rem 0 0}
+nav.toc li{margin:.15rem 0}
+h2{margin:2.3rem 0 .5rem;color:var(--blu);font:700 1.5rem/1.15 var(--serif);letter-spacing:-.01em}
+h2::after{content:"";display:block;width:70px;height:8px;margin-top:.4rem;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 92 9'%3E%3Cpath d='M2 5Q12 0 22 5T42 5T62 5T90 5' fill='none' stroke='%239a3f27' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat}
+p,li{max-width:68ch}
+table{border-collapse:collapse;width:100%;font-size:.96rem;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:.6rem .7rem;text-align:left;vertical-align:top}
+th{background:#f6efdc}
+address{font-style:normal;background:#f6efdc;border-radius:8px;padding:1rem 1.2rem}
+footer{max-width:820px;margin:2rem auto 0;padding:1.5rem 1.25rem 3rem;text-align:center;color:var(--mut);font-size:.9rem}
+@media (max-width:640px){nav.toc ol{columns:1}.bar a.back span{display:none}}
+</style>
 </head>
-
 <body>
 
-<header>
-  <h1 id="title">Privacy Policy</h1>
-  <p>Rassegna Senza Orario Senza Bandiera</p>
+<header class="hero">
+  <div class="bar">
+    <a class="back" href="https://rassegnasosb.it/">← <span class="it">Torna al sito</span><span class="en">Back to website</span></a>
+    <div class="lang" role="group" aria-label="Lingua / Language">
+      <button type="button" data-set="it" aria-pressed="true" lang="it">IT</button>
+      <button type="button" data-set="en" aria-pressed="false" lang="en">EN</button>
+    </div>
+  </div>
+  <h1><span class="it">Informativa sulla privacy</span><span class="en">Privacy notice</span></h1>
+  <p><span class="it">Come trattiamo i tuoi dati personali quando visiti questo sito o ci scrivi.</span><span class="en">How we handle your personal data when you visit this website or contact us.</span></p>
+  <span class="rass">Rassegna Senza Orario Senza Bandiera</span>
 </header>
 
-<div class="container">
+<main><div class="page">
 
-  <div class="lang">
-  <button onclick="setLang('it')">🇮🇹 Italiano</button>
-  <button onclick="setLang('en')">🇬🇧 English</button>
+<!-- ================= ITALIANO ================= -->
+<div class="it" lang="it">
+<p class="upd">Ultimo aggiornamento: 4 dicembre 2026. Informativa resa ai sensi degli artt. 13 e 14 del Regolamento (UE) 2016/679 (GDPR).</p>
+
+<div class="brief"><b>In breve</b>
+<ul>
+<li>Il sito non usa cookie di profilazione, strumenti di marketing o sistemi di tracciamento.</li>
+<li>Non ci sono moduli di contatto: se ci scrivi, lo fai tu via email.</li>
+<li>Il pulsante per iscriversi al canale WhatsApp ti porta fuori dal sito, su WhatsApp.</li>
+<li>Usiamo i tuoi dati solo per risponderti.</li>
+</ul></div>
+
+<nav class="toc" aria-label="Indice"><b>Indice</b><ol>
+<li><a href="#titolare">Titolare del trattamento</a></li>
+<li><a href="#dati">Dati trattati</a></li>
+<li><a href="#finalita">Finalità e basi giuridiche</a></li>
+<li><a href="#destinatari">Destinatari dei dati</a></li>
+<li><a href="#estero">Trasferimenti fuori dall’UE</a></li>
+<li><a href="#conservazione">Conservazione</a></li>
+<li><a href="#diritti">I tuoi diritti</a></li>
+<li><a href="#cookie">Cookie e servizi di terzi</a></li>
+<li><a href="#modifiche">Modifiche</a></li>
+</ol></nav>
+
+<h2 id="titolare">1. Titolare del trattamento</h2>
+<address><strong>Dedalofurioso Società Cooperativa</strong><br>
+Via San Francesco 24, Dueville (VI)<br>
+P. IVA / C.F. / Registro Imprese di Vicenza: 03072080249<br>
+Telefono: 0444 040716<br>
+Email: <a href="mailto:info@dedalofurioso.it">info@dedalofurioso.it</a> · <a href="mailto:amministrazione@dedalofurioso.it">amministrazione@dedalofurioso.it</a><br>
+PEC: <a href="mailto:dedalofurioso@pec.confcooperative.it">dedalofurioso@pec.confcooperative.it</a></address>
+<p>La Rassegna Senza Orario Senza Bandiera è un progetto di Dedalofurioso Società Cooperativa. Per qualsiasi domanda sulla privacy puoi scrivere ai recapiti sopra.</p>
+
+<h2 id="dati">2. Dati trattati</h2>
+<p><strong>Dati di navigazione.</strong> Il sito è ospitato su GitHub Pages: il server che lo ospita può registrare automaticamente dati tecnici (per esempio indirizzo IP, data e ora, pagina richiesta, tipo di browser). Servono al funzionamento e alla sicurezza del servizio. Noi non li usiamo per identificarti né per profilarti.</p>
+<p><strong>Email.</strong> Se ci scrivi, trattiamo il tuo indirizzo email, il contenuto del messaggio ed eventuali altri dati che scegli di comunicarci.</p>
+<p><strong>Canale WhatsApp.</strong> Sul sito c’è un pulsante per iscriversi al canale WhatsApp della Rassegna. Cliccandolo lasci il sito e apri WhatsApp, un servizio di terzi che tratta i tuoi dati secondo la propria informativa. Per come funzionano i canali, di norma noi non riceviamo il tuo numero di telefono né i tuoi dati di profilo.</p>
+<p>Non chiediamo dati particolari (come salute o opinioni) e ti invitiamo a non inviarceli.</p>
+
+<h2 id="finalita">3. Finalità e basi giuridiche</h2>
+<table>
+<tr><th>Finalità</th><th>Base giuridica</th></tr>
+<tr><td>Rispondere alle richieste che ci invii via email</td><td>Legittimo interesse a riscontrare chi ci scrive e, se la richiesta riguarda una collaborazione o una partecipazione, misure precontrattuali richieste da te (art. 6.1.f e 6.1.b GDPR)</td></tr>
+<tr><td>Sicurezza del sito e difesa di un diritto</td><td>Legittimo interesse del titolare (art. 6.1.f)</td></tr>
+<tr><td>Adempimenti previsti dalla legge</td><td>Obbligo legale (art. 6.1.c)</td></tr>
+</table>
+<p>I dati non sono usati per marketing diretto né per profilazione, e non sono previste decisioni basate su trattamenti automatizzati. Conferire i dati è facoltativo, ma senza di essi non possiamo risponderti.</p>
+
+<h2 id="destinatari">4. Destinatari dei dati</h2>
+<p>I dati non sono diffusi. Possono essere conosciuti, solo per quanto necessario, da:</p>
+<ul>
+<li><strong>GitHub, Inc.</strong> (gruppo Microsoft, Stati Uniti), che ospita il sito tramite GitHub Pages;</li>
+<li>il fornitore del servizio di posta elettronica;</li>
+<li><strong>WhatsApp</strong> (WhatsApp Ireland Limited, gruppo Meta), per chi si iscrive al canale;</li>
+<li>consulenti e fornitori che assistono la cooperativa, vincolati alla riservatezza;</li>
+<li>le autorità pubbliche, quando la legge lo richiede.</li>
+</ul>
+
+<h2 id="estero">5. Trasferimenti fuori dall’UE</h2>
+<p>Non trasferiamo i tuoi dati fuori dallo Spazio Economico Europeo di nostra iniziativa. Tuttavia GitHub, Inc. ha sede negli Stati Uniti e anche WhatsApp può trattare dati fuori dall’UE. In questi casi i trasferimenti avvengono secondo le garanzie previste dal GDPR e adottate dai rispettivi fornitori (ad esempio la decisione di adeguatezza sul Data Privacy Framework UE-USA o le clausole contrattuali standard). Per i dettagli rimandiamo alle loro informative, come quella di <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub</a>.</p>
+
+<h2 id="conservazione">6. Conservazione</h2>
+<ul>
+<li><strong>Email e richieste:</strong> per il tempo necessario a risponderti e, di norma, non oltre 12 mesi dall’ultimo contatto, salvo che nasca un rapporto che richieda tempi più lunghi.</li>
+<li><strong>Documenti contabili e fiscali:</strong> per i termini previsti dalla legge.</li>
+<li><strong>Dati di navigazione:</strong> per il tempo stabilito da GitHub nella propria informativa.</li>
+</ul>
+
+<h2 id="diritti">7. I tuoi diritti</h2>
+<p>In ogni momento puoi chiederci:</p>
+<ul>
+<li>l’accesso ai tuoi dati e una copia;</li>
+<li>la rettifica dei dati inesatti o la loro integrazione;</li>
+<li>la cancellazione (“diritto all’oblio”), nei casi previsti;</li>
+<li>la limitazione del trattamento;</li>
+<li>la portabilità dei dati che ci hai fornito;</li>
+<li>di opporti al trattamento fondato sul legittimo interesse.</li>
+</ul>
+<p>Per esercitare i tuoi diritti scrivi a <a href="mailto:info@dedalofurioso.it">info@dedalofurioso.it</a>. Rispondiamo entro un mese. Se ritieni che il trattamento violi la normativa, puoi presentare reclamo al <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it" rel="noopener">www.garanteprivacy.it</a>).</p>
+
+<h2 id="cookie">8. Cookie e servizi di terzi</h2>
+<p>Il sito <strong>non installa cookie</strong> di profilazione né di analisi statistica e non usa strumenti come Google Analytics o Meta Pixel. Per questo non mostra un banner dei cookie. Se scegli la lingua di questa pagina, la scelta vale solo finché la tieni aperta e non viene salvata.</p>
+<p>Il sito contiene link verso altri siti e servizi (per esempio WhatsApp e Facebook). Se li apri, valgono le informative di quei servizi, su cui non abbiamo controllo.</p>
+
+<h2 id="modifiche">9. Modifiche</h2>
+<p>Se cambiamo il modo in cui trattiamo i dati (per esempio aggiungendo uno strumento di statistica), aggiorniamo questa pagina e la data in alto.</p>
 </div>
 
-  <div class="box">
+<!-- ================= ENGLISH ================= -->
+<div class="en" lang="en">
+<p class="upd">Last updated: 4 December 2026. This notice is provided under Articles 13 and 14 of Regulation (EU) 2016/679 (GDPR). The Italian version is the original; this is a courtesy translation.</p>
 
-    <!-- IT -->
-    <div id="it">
+<div class="brief"><b>In short</b>
+<ul>
+<li>This website uses no profiling cookies, marketing tools or tracking systems.</li>
+<li>There are no contact forms: if you write to us, you do so by email.</li>
+<li>The button to join our WhatsApp channel takes you off this site, to WhatsApp.</li>
+<li>We use your data only to reply to you.</li>
+</ul></div>
 
-      <p><strong>Informativa ai sensi del Regolamento UE 2016/679 (GDPR)</strong></p>
+<nav class="toc" aria-label="Contents"><b>Contents</b><ol>
+<li><a href="#en-controller">Data controller</a></li>
+<li><a href="#en-data">Data we process</a></li>
+<li><a href="#en-purposes">Purposes and legal bases</a></li>
+<li><a href="#en-recipients">Who receives your data</a></li>
+<li><a href="#en-transfers">Transfers outside the EU</a></li>
+<li><a href="#en-retention">Retention</a></li>
+<li><a href="#en-rights">Your rights</a></li>
+<li><a href="#en-cookies">Cookies and third-party services</a></li>
+<li><a href="#en-changes">Changes</a></li>
+</ol></nav>
 
-      <p>
-        Questo sito non utilizza cookie di profilazione, strumenti di marketing o sistemi di tracciamento.
-        Non vengono raccolti dati personali automaticamente.
-      </p>
+<h2 id="en-controller">1. Data controller</h2>
+<address><strong>Dedalofurioso Società Cooperativa</strong><br>
+Via San Francesco 24, Dueville (VI), Italy<br>
+VAT no. / Tax code / Vicenza Business Register: 03072080249<br>
+Phone: +39 0444 040716<br>
+Email: <a href="mailto:info@dedalofurioso.it">info@dedalofurioso.it</a> · <a href="mailto:amministrazione@dedalofurioso.it">amministrazione@dedalofurioso.it</a><br>
+Certified email (PEC): <a href="mailto:dedalofurioso@pec.confcooperative.it">dedalofurioso@pec.confcooperative.it</a></address>
+<p>The Rassegna Senza Orario Senza Bandiera is a project of Dedalofurioso Società Cooperativa. For any privacy question you can write to the contacts above.</p>
 
-      <p>
-        I dati eventualmente inviati volontariamente dall’utente (es. email di contatto)
-        vengono utilizzati esclusivamente per rispondere alle richieste ricevute.
-      </p>
+<h2 id="en-data">2. Data we process</h2>
+<p><strong>Browsing data.</strong> This website is hosted on GitHub Pages: the hosting server may automatically record technical data (for example IP address, date and time, requested page, browser type). It is needed to run and secure the service. We do not use it to identify or profile you.</p>
+<p><strong>Email.</strong> If you write to us, we process your email address, the content of your message and any other data you choose to share.</p>
+<p><strong>WhatsApp channel.</strong> The website has a button to join the Rassegna’s WhatsApp channel. When you click it you leave this site and open WhatsApp, a third-party service that processes your data under its own privacy notice. Because of how channels work, we normally do not receive your phone number or profile data.</p>
+<p>We do not ask for special categories of data (such as health or opinions) and ask you not to send them.</p>
 
-      <h2>Titolare del trattamento</h2>
+<h2 id="en-purposes">3. Purposes and legal bases</h2>
+<table>
+<tr><th>Purpose</th><th>Legal basis</th></tr>
+<tr><td>Replying to requests you send us by email</td><td>Legitimate interest in replying to people who write to us and, if the request concerns collaboration or participation, steps taken at your request before a contract (Art. 6(1)(f) and 6(1)(b) GDPR)</td></tr>
+<tr><td>Website security and defending a legal claim</td><td>Legitimate interest of the controller (Art. 6(1)(f))</td></tr>
+<tr><td>Obligations required by law</td><td>Legal obligation (Art. 6(1)(c))</td></tr>
+</table>
+<p>Your data is not used for direct marketing or profiling, and no decisions are made solely by automated means. Providing data is optional, but without it we cannot reply.</p>
 
-      <p class="small">
-        Dedalofurioso Società Cooperativa<br>
-        Via San Francesco 24, Dueville (VI)<br>
-        P.IVA / C.F. / Registro Imprese Vicenza: 03072080249<br>
-        Telefono: 0444 040716<br>
-        Email: info@dedalofurioso.it<br>
-        PEC: dedalofurioso@pec.confcooperative.it
-      </p>
+<h2 id="en-recipients">4. Who receives your data</h2>
+<p>Your data is not published. It may be known, only as far as necessary, to:</p>
+<ul>
+<li><strong>GitHub, Inc.</strong> (Microsoft group, United States), which hosts the website via GitHub Pages;</li>
+<li>the provider of the email service;</li>
+<li><strong>WhatsApp</strong> (WhatsApp Ireland Limited, Meta group), for people who join the channel;</li>
+<li>advisers and suppliers assisting the cooperative, bound by confidentiality;</li>
+<li>public authorities, when required by law.</li>
+</ul>
 
-      <h2>Dati trattati</h2>
-      <p class="small">
-        - Dati forniti volontariamente dall’utente (email, messaggi)<br>
-        - Nessun dato sensibile o automatizzato viene raccolto
-      </p>
+<h2 id="en-transfers">5. Transfers outside the EU</h2>
+<p>We do not transfer your data outside the European Economic Area on our own initiative. However, GitHub, Inc. is based in the United States and WhatsApp may also process data outside the EU. Such transfers rely on the safeguards provided by the GDPR and adopted by those providers (for example the adequacy decision on the EU-US Data Privacy Framework, or standard contractual clauses). Please see their notices for details, such as the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub privacy statement</a>.</p>
 
-      <h2>Finalità</h2>
-      <p class="small">
-        Rispondere alle richieste inviate volontariamente dagli utenti.
-      </p>
+<h2 id="en-retention">6. Retention</h2>
+<ul>
+<li><strong>Emails and requests:</strong> for as long as needed to reply and, as a rule, no more than 12 months from the last contact, unless a relationship arises that requires longer.</li>
+<li><strong>Accounting and tax records:</strong> for the periods required by law.</li>
+<li><strong>Browsing data:</strong> for the period set by GitHub in its own notice.</li>
+</ul>
 
-      <h2>Conservazione</h2>
-      <p class="small">
-        I dati sono conservati solo per il tempo necessario alla risposta.
-      </p>
+<h2 id="en-rights">7. Your rights</h2>
+<p>At any time you can ask us for:</p>
+<ul>
+<li>access to your data and a copy of it;</li>
+<li>correction of inaccurate data or completion of incomplete data;</li>
+<li>erasure (“right to be forgotten”), in the cases provided for;</li>
+<li>restriction of processing;</li>
+<li>portability of the data you gave us;</li>
+<li>objection to processing based on legitimate interest.</li>
+</ul>
+<p>To exercise your rights, write to <a href="mailto:info@dedalofurioso.it">info@dedalofurioso.it</a>. We reply within one month. If you believe the processing breaches the law, you can lodge a complaint with the Italian data protection authority, the <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it" rel="noopener">www.garanteprivacy.it</a>), or with the authority of your own country.</p>
 
-      <h2>Diritti dell’utente</h2>
-      <p class="small">
-        È possibile richiedere in qualsiasi momento la cancellazione o modifica dei dati scrivendo all’email indicata.
-      </p>
+<h2 id="en-cookies">8. Cookies and third-party services</h2>
+<p>This website <strong>does not install</strong> profiling or statistics cookies and does not use tools such as Google Analytics or Meta Pixel. For this reason it shows no cookie banner. If you choose a language on this page, the choice lasts only while the page is open and is not saved.</p>
+<p>The website contains links to other sites and services (for example WhatsApp and Facebook). If you open them, those services’ own privacy notices apply, and we have no control over them.</p>
 
-    </div>
-
-    <!-- EN -->
-    <div id="en" style="display:none">
-
-      <p><strong>Privacy Policy (EU Regulation 2016/679 - GDPR)</strong></p>
-
-      <p>
-        This website does not use profiling cookies, marketing tools, or tracking systems.
-        No personal data is automatically collected.
-      </p>
-
-      <p>
-        Any data voluntarily sent by the user (e.g. contact email)
-        is used only to respond to requests.
-      </p>
-
-      <h2>Data Controller</h2>
-
-      <p class="small">
-        Dedalofurioso Società Cooperativa<br>
-        Via San Francesco 24, Dueville (VI), Italy<br>
-        VAT / Tax Code / Business Register Vicenza: 03072080249<br>
-        Phone: +39 0444 040716<br>
-        Email: info@dedalofurioso.it<br>
-        PEC: dedalofurioso@pec.confcooperative.it
-      </p>
-
-      <h2>Data processed</h2>
-      <p class="small">
-        - Voluntarily provided data (email, messages)<br>
-        - No automated or sensitive data is collected
-      </p>
-
-      <h2>Purpose</h2>
-      <p class="small">
-        To respond to user inquiries.
-      </p>
-
-      <h2>Retention</h2>
-      <p class="small">
-        Data is kept only for the time necessary to respond.
-      </p>
-
-      <h2>User rights</h2>
-      <p class="small">
-        Users may request deletion or modification of their data at any time via email.
-      </p>
-
-    </div>
-
-  </div>
-
-  <div style="text-align:center; margin-top:2rem;">
-    <a
-      id="backBtn"
-      href="https://rassegnasosb.it/"
-      style="
-        display:inline-block;
-        padding:0.9rem 1.6rem;
-        background:#2f6fa3;
-        color:white;
-        text-decoration:none;
-        font-weight:600;
-        border-radius:999px;
-      ">
-      ← Torna al sito
-    </a>
-  </div>
-
+<h2 id="en-changes">9. Changes</h2>
+<p>If we change the way we process data (for example by adding an analytics tool), we will update this page and the date at the top.</p>
 </div>
+
+</div></main>
+
+<footer>© Rassegna Senza Orario Senza Bandiera · Dedalofurioso Società Cooperativa · <a href="https://rassegnasosb.it/">rassegnasosb.it</a></footer>
 
 <script>
-function setLang(lang) {
-
-  const it = document.getElementById("it");
-  const en = document.getElementById("en");
-  const title = document.getElementById("title");
-  const backBtn = document.getElementById("backBtn");
-
-  if (lang === "it") {
-
-    it.style.display = "block";
-    en.style.display = "none";
-
-    title.textContent = "Informativa Privacy";
-
-    backBtn.textContent = "← Torna al sito";
-
-  } else {
-
-    it.style.display = "none";
-    en.style.display = "block";
-
-    title.textContent = "Privacy Policy";
-
-    backBtn.textContent = "← Back to website";
-
+(function(){
+  var root=document.documentElement,btns=document.querySelectorAll(".lang button");
+  var T={it:"Informativa sulla privacy | Rassegna Senza Orario Senza Bandiera",en:"Privacy notice | Rassegna Senza Orario Senza Bandiera"};
+  function set(l){
+    root.setAttribute("data-l",l);root.lang=l;document.title=T[l];
+    for(var i=0;i<btns.length;i++){btns[i].setAttribute("aria-pressed",btns[i].getAttribute("data-set")===l?"true":"false")}
   }
-}
-
-setLang("it");
+  for(var i=0;i<btns.length;i++){btns[i].addEventListener("click",function(){set(this.getAttribute("data-set"))})}
+})();
 </script>
-
 </body>
 </html>
-
