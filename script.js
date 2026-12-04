@@ -259,3 +259,45 @@ document.addEventListener("DOMContentLoaded", function () {
   elements.forEach(el => observer.observe(el));
 
 });
+
+
+/* =====================================
+   DIARIO DI VIAGGIO - extra 2026
+   ===================================== */
+(function () {
+  // voce di menu della pagina corrente
+  var here = (location.pathname.split("/").pop() || "index.html");
+  document.querySelectorAll(".nav-menu a[href]").forEach(function (a) {
+    if (a.closest(".menu-logo")) return;
+    var h = a.getAttribute("href").split("/").pop();
+    if (h && h === here) { a.classList.add("current"); a.setAttribute("aria-current", "page"); }
+  });
+
+  // comparsa elementi allo scroll
+  var rv = document.querySelectorAll(".rv");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.15, rootMargin: "0px 0px -40px 0px" });
+    rv.forEach(function (el) { io.observe(el); });
+  } else {
+    rv.forEach(function (el) { el.classList.add("in"); });
+  }
+
+  // video di sfondo: fermo se l'utente riduce i movimenti, in pausa quando non si vede
+  var v = document.querySelector(".hero-video video");
+  if (v) {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      v.removeAttribute("autoplay"); v.pause();
+    } else if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          if (e.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+          else { v.pause(); }
+        });
+      }, { threshold: 0.05 }).observe(v);
+    }
+  }
+})();

@@ -1404,3 +1404,252 @@ footer img {
     transform: none;
   }
 }
+
+
+/* =========================================================
+   16. RESTYLING "DIARIO DI VIAGGIO" 2026
+   Aggiunto in coda: sovrascrive le regole precedenti,
+   mantiene tutte le classi esistenti (nessuna pagina si rompe).
+   ========================================================= */
+:root{
+  --avorio:#f3ead7; --carta:#fbf6ea; --carta-chiara:#fffdf6; --kraft:#e6d7b9;
+  --bordo:#dccfb3; --blu-notte:#2d6ca0; --stampa:#9a3f27; --inchiostro:#1c2a30;
+  --nastro:rgba(214,190,140,.7);
+  --mano:"Bradley Hand","Segoe Print","Ink Free","Marker Felt","Comic Sans MS",cursive;
+}
+body{
+  background-color:var(--avorio);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .33 0 0 0 0 .18 0 0 0 .1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+section h2::after{
+  content:"";display:block;width:92px;height:9px;margin-top:.6rem;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 92 9'%3E%3Cpath d='M2 5Q12 0 22 5T42 5T62 5T90 5' fill='none' stroke='%239a3f27' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat;
+}
+.hero h2::after,footer h2::after,#modal-title::after{display:none}
+
+/* ---------- HERO: video a tutta pagina + bordo di carta strappata ---------- */
+.hero{
+  min-height:clamp(640px,94vh,920px);padding:175px 1.5rem 8rem;background:radial-gradient(ellipse at 15% 100%,rgba(255,190,110,.4),transparent 55%),linear-gradient(160deg,#2f6fa3 0%,#4a93cc 100%);
+}
+.hero::before{
+  background:linear-gradient(180deg,rgba(47,111,163,.5) 0%,rgba(47,111,163,.18) 45%,rgba(120,62,30,.55) 100%);
+}
+.hero::after{
+  content:"";position:absolute;z-index:3;left:0;right:0;bottom:-1px;height:44px;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 44' preserveAspectRatio='none'%3E%3Cpath fill='%23f3ead7' d='M0 44V22l30 6 40-12 45 10 38-14 52 13 36-9 60 14 44-12 50 11 38-13 70 14 40-10 52 12 46-14 58 13 40-8 60 12 44-11 50 10 36-12 64 14 48-9 42 10V44z'/%3E%3C/svg%3E") bottom/100% 100% no-repeat;
+}
+.hero-video{position:absolute;z-index:-2;inset:0;margin:0}
+.hero-video video{
+  display:block;width:100%;height:100%;aspect-ratio:auto;border:0;border-radius:0;box-shadow:none;
+  object-fit:cover;filter:saturate(.95) brightness(.84);
+}
+.hero h1{font-size:clamp(2.9rem,8.2vw,7rem);line-height:.96;letter-spacing:-.04em;text-shadow:0 4px 30px rgba(0,0,0,.35)}
+.hero h1 em{
+  font-style:italic;font-weight:400;color:#ffe9b8;
+  text-decoration:underline wavy rgba(255,233,184,.7);text-decoration-thickness:3px;text-underline-offset:.1em;text-decoration-skip-ink:none;
+}
+.hero-subtitle{
+  font-family:var(--mano);font-style:normal;font-size:clamp(1.5rem,3.6vw,2.4rem);color:#ffe9b8;
+  transform:rotate(-1.6deg);text-shadow:0 2px 14px rgba(0,0,0,.45);margin:.8rem 0 .4rem;
+}
+.hero p{text-shadow:0 1px 12px rgba(0,0,0,.4)}
+.stamp{
+  position:absolute;z-index:4;right:clamp(.8rem,5vw,5rem);bottom:4.2rem;width:clamp(92px,12vw,150px);
+  color:#ffe9b8;opacity:.93;transform:rotate(12deg);pointer-events:none;
+}
+.stamp text{font:700 12.5px "Avenir Next",system-ui,sans-serif;letter-spacing:.12em;fill:currentColor}
+.stamp .big{font:700 30px "Iowan Old Style",Georgia,serif;letter-spacing:.02em}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.hero-content>:not(.hero-video){animation:rise 1s cubic-bezier(.2,.8,.2,1) both}
+.hero-content>:nth-child(2){animation-delay:.12s}.hero-content>:nth-child(3){animation-delay:.26s}
+.hero-content>:nth-child(4){animation-delay:.4s}.hero-content>:nth-child(5){animation-delay:.52s}
+
+/* ---------- Biglietto (bottoni principali) ---------- */
+.cta,.btn-link{
+  position:relative;border:0;border-radius:6px;padding:.95rem 2.1rem;font-size:.95rem;letter-spacing:.05em;text-transform:uppercase;
+  -webkit-mask:radial-gradient(circle at 0 50%,#0000 9px,#000 10px) left/51% 100% no-repeat,radial-gradient(circle at 100% 50%,#0000 9px,#000 10px) right/51% 100% no-repeat;
+  mask:radial-gradient(circle at 0 50%,#0000 9px,#000 10px) left/51% 100% no-repeat,radial-gradient(circle at 100% 50%,#0000 9px,#000 10px) right/51% 100% no-repeat;
+}
+.cta{background:var(--carta-chiara);color:var(--stampa);box-shadow:none}
+.cta::after,.btn-link::after,.evento-btn::after{content:"→";margin-left:.6rem;transition:transform .25s}
+.cta:hover::after,.btn-link:hover::after,.evento-btn:hover::after{transform:translateX(5px)}
+.cta:hover{background:#fff;color:var(--stampa);transform:translateY(-3px);box-shadow:none}
+.btn-link{background:var(--stampa);color:#fff;box-shadow:none}
+.btn-link:hover{background:#7d321e;box-shadow:none}
+
+/* ---------- Pagina del diario ---------- */
+#la-rassegna{max-width:960px}
+.sosb-description{
+  position:relative;padding:clamp(1.6rem,4.5vw,3.4rem);background:var(--carta);
+  border-radius:4px 16px 16px 4px;border-left:7px double rgba(154,63,39,.4);
+  box-shadow:0 1px 2px rgba(60,40,10,.1),0 22px 50px rgba(60,40,10,.14);
+}
+.sosb-description::before{
+  content:"";position:absolute;top:-14px;left:50%;width:120px;height:30px;margin-left:-60px;
+  background:var(--nastro);transform:rotate(-2deg);box-shadow:0 2px 5px rgba(60,40,10,.15);
+}
+.sosb-description p:first-of-type::first-letter{
+  float:left;margin:.1rem .7rem 0 0;color:var(--stampa);font:700 4.6rem/.8 var(--font-editoriale);
+}
+#la-rassegna .btn-wrapper{margin-top:2.4rem}
+
+/* ---------- Quattro timbri (home) ---------- */
+.timbri{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.6rem;margin-top:2.4rem}
+.timbro{
+  position:relative;padding:1.8rem 1.5rem 1.6rem;border:2px solid currentColor;border-radius:12px;color:var(--stampa);
+  box-shadow:inset 0 0 0 6px var(--avorio),inset 0 0 0 8px currentColor;background:rgba(255,253,246,.55);
+  transform:rotate(var(--r,0deg));transition:transform .3s;
+}
+.timbro:nth-child(1){--r:-1.2deg}.timbro:nth-child(2){--r:1deg;color:var(--blu-notte)}
+.timbro:nth-child(3){--r:-.8deg;color:#3d7556}.timbro:nth-child(4){--r:1.3deg;color:#7d4e2c}
+.timbro:hover{transform:rotate(0) scale(1.02)}
+.timbro span{font:700 .8rem var(--font-testo);letter-spacing:.2em;opacity:.8}
+.timbro{container-type:inline-size;min-width:0}
+.timbro h3{margin:.3rem 0 .5rem;font:700 1.45rem/1.05 var(--font-editoriale);letter-spacing:0;text-transform:uppercase;overflow-wrap:anywhere;hyphens:auto}
+@supports (font-size:1cqi){.timbro h3{font-size:clamp(1.25rem,10.5cqi,2.1rem)}}
+.timbro p{margin:0;color:var(--inchiostro);font-size:.97rem;line-height:1.6}
+
+/* ---------- Le tappe (home) ---------- */
+.tappe{list-style:none;margin:3rem 0 0;padding:0;display:flex;justify-content:space-between;position:relative}
+.tappe::before{
+  content:"";position:absolute;left:4%;right:4%;top:16px;border-top:3px dashed var(--stampa);opacity:.5;
+  transform-origin:left;transition:transform 1.8s cubic-bezier(.3,.7,.2,1);
+}
+.tappe li{position:relative;flex:1;padding-top:3.1rem;text-align:center;color:var(--blu-notte);font:700 1.15rem/1.25 var(--font-editoriale)}
+.tappe li::before{
+  content:"";position:absolute;top:5px;left:50%;width:22px;height:22px;margin-left:-11px;border-radius:50%;
+  background:var(--carta);border:4px solid var(--stampa);box-shadow:0 0 0 6px rgba(154,63,39,.12);
+  transition:transform .5s cubic-bezier(.3,1.5,.5,1) calc(var(--i)*.28s);
+}
+.tappe-nota{display:block;margin-top:2.2rem;font:1.35rem var(--mano);color:var(--stampa);transform:rotate(-1deg)}
+.more{display:inline-block;margin-top:1.6rem;font-weight:800;color:var(--stampa);text-decoration:none;border-bottom:2px solid currentColor}
+.more:hover{color:#7d321e}
+@media (scripting:enabled){
+  .rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.22,1,.36,1)}
+  .rv.in{opacity:1;transform:none}
+  .tappe::before{transform:scaleX(0)}.tappe li::before{transform:scale(0)}
+  .tappe.in::before{transform:scaleX(1)}.tappe.in li::before{transform:scale(1)}
+}
+@media (max-width:700px){
+  .tappe{flex-direction:column;gap:0;margin-left:.4rem}
+  .tappe::before{left:10px;right:auto;top:8px;bottom:8px;border-top:0;border-left:3px dashed var(--stampa);transform-origin:top}
+  @media (scripting:enabled){.tappe::before{transform:scaleY(0)}.tappe.in::before{transform:scaleY(1)}}
+  .tappe li{padding:.2rem 0 1.5rem 3.2rem;text-align:left}
+  .tappe li::before{top:2px;left:0;margin-left:0}
+}
+
+/* ---------- MENU: itinerario con tappe ---------- */
+.hamburger{border-color:rgba(255,233,184,.7);background:rgba(14,40,62,.3)}
+.hamburger .line{background:#ffe9b8}
+.nav-menu{
+  background-color:var(--carta);border-left:2px dashed rgba(154,63,39,.45);
+  box-shadow:-24px 0 70px rgba(14,40,62,.3);
+}
+.nav-menu ul{position:relative;margin-top:1.2rem;padding-left:2.6rem;text-align:left}
+.nav-menu ul::before{content:"";position:absolute;left:12px;top:5.6rem;bottom:1.4rem;border-left:3px dashed var(--stampa);opacity:.45}
+.nav-menu li:not(.menu-logo){position:relative;margin:.2rem 0}
+.nav-menu li:not(.menu-logo)::before{
+  content:"";position:absolute;left:-2.55rem;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;
+  border:3px solid var(--stampa);background:var(--carta);opacity:0;transform:scale(0);
+}
+.nav-menu li:hover::before,.nav-menu li:has(a.current)::before{background:var(--stampa)}
+.nav-menu.active li:not(.menu-logo)::before{animation:pin .45s cubic-bezier(.3,1.6,.5,1) both}
+.nav-menu.active li:nth-child(2)::before{animation-delay:.25s}.nav-menu.active li:nth-child(3)::before{animation-delay:.4s}
+.nav-menu.active li:nth-child(4)::before{animation-delay:.55s}.nav-menu.active li:nth-child(5)::before{animation-delay:.7s}
+.nav-menu.active li:nth-child(6)::before{animation-delay:.85s}
+@keyframes pin{to{opacity:1;transform:scale(1)}}
+.menu-logo{margin-left:-2.6rem;margin-bottom:1rem;text-align:center}
+.nav-menu a{padding:.55rem 0;font-size:clamp(1.3rem,3vw,1.75rem);color:var(--blu-notte)}
+.nav-menu a.current{color:var(--stampa)}
+#close-menu{border-color:var(--bordo);color:var(--stampa)}
+
+/* ---------- PROGRAMMA: biglietti appuntati ---------- */
+#programma-2026{background:transparent}
+.mese-separatore{
+  display:flex;align-items:center;gap:.8rem;font:400 clamp(2.1rem,4.5vw,3.2rem)/1.1 var(--mano);color:var(--stampa);
+  text-transform:capitalize;padding-bottom:.4rem;
+}
+.mese-separatore::before{content:"";flex:none;width:16px;height:16px;border:4px solid currentColor;border-radius:50%}
+.mese-separatore::after{position:static;flex:1;width:auto;height:0;border-top:2px dashed var(--stampa);border-radius:0;background:none;opacity:.4;margin-top:.4rem}
+.evento-box{
+  position:relative;padding:1.2rem 1.2rem 1.5rem;border:0;border-radius:3px;background:var(--carta-chiara);
+  box-shadow:0 1px 1px rgba(60,40,10,.1),0 16px 34px rgba(60,40,10,.15);
+  transform:rotate(var(--r,0deg));
+}
+.evento-box:nth-child(odd){--r:-.5deg}.evento-box:nth-child(even){--r:.45deg}
+.evento-box::before{
+  content:"";position:absolute;z-index:2;top:-13px;left:50%;width:92px;height:26px;margin-left:-46px;
+  background:var(--nastro);transform:rotate(-2.5deg);box-shadow:0 2px 4px rgba(60,40,10,.15);
+}
+.evento-box:hover{transform:rotate(0) translateY(-7px);border-color:transparent;box-shadow:0 2px 2px rgba(60,40,10,.1),0 28px 50px rgba(60,40,10,.22)}
+#programma-2026 .evento-box img.evento-img{border:7px solid #fff;border-radius:2px !important;box-shadow:0 2px 8px rgba(60,40,10,.18)}
+.evento-data{
+  background:transparent;color:var(--stampa);border:2px solid var(--stampa);border-radius:4px;padding:.3rem .65rem;
+  transform:rotate(-2deg);letter-spacing:.1em;
+}
+.evento-titolo{color:var(--blu-notte)}
+.evento-location{background:var(--kraft);color:#6b3321;border-radius:3px}
+.evento-btn{border-radius:4px;background:var(--blu-notte);letter-spacing:.03em}
+.evento-btn:hover{background:var(--stampa)}
+
+/* ---------- Archivio, stemmi, profilo ---------- */
+.anno,.stemma-comune{background:var(--carta-chiara);border:0;border-radius:3px;box-shadow:0 1px 1px rgba(60,40,10,.1),0 10px 24px rgba(60,40,10,.13)}
+.anno{border:2px dashed rgba(154,63,39,.5);transform:rotate(var(--r,0deg))}
+.anno:nth-child(odd){--r:-1.2deg}.anno:nth-child(even){--r:1deg}
+.anno:hover,.stemma-comune:hover{transform:rotate(0) translateY(-4px)}
+.anno a{color:var(--stampa);font:700 1.5rem var(--font-editoriale)}
+.nerio-foto{border:10px solid #fff;border-radius:3px;transform:rotate(-2deg);box-shadow:0 2px 3px rgba(60,40,10,.12),0 18px 36px rgba(60,40,10,.2)}
+.nerio-citazione{font:1.6rem/1.3 var(--mano);font-style:normal;color:var(--stampa)}
+
+/* ---------- Modale: cartolina ---------- */
+.modal{background:rgba(14,30,44,.82)}
+.modal-content{background:var(--carta-chiara);border:0;border-radius:4px;box-shadow:0 30px 90px rgba(0,0,0,.4)}
+.modal-close{border-color:var(--stampa);color:var(--stampa);background:var(--carta-chiara)}
+#modal-title{color:var(--blu-notte)}
+
+/* ---------- Footer: fine del viaggio ---------- */
+footer{
+  background:linear-gradient(160deg,#2a6598 0%,#3b7db4 100%);padding:4rem 1.5rem 2.2rem;
+}
+footer::before{
+  top:0;left:0;width:100%;height:0;border-top:3px dashed rgba(255,233,184,.5);border-radius:0;background:none;transform:none;
+}
+footer a{text-decoration:underline;text-decoration-color:rgba(255,233,184,.4)}
+footer a:hover{color:#ffe9b8}
+
+@media (max-width:767px){
+  .hero{min-height:680px;padding:150px 1.2rem 7rem}
+  .stamp{bottom:3.4rem;width:86px}
+  .cta,.btn-link{padding:.95rem 1.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero-content>:not(.hero-video){animation:none}
+  .rv,.tappe::before,.tappe li::before{opacity:1 !important;transform:none !important}
+  .nav-menu.active li:not(.menu-logo)::before{animation:none;opacity:1;transform:none}
+}
+
+
+/* ---------- Pagine interne: stessa famiglia della home ---------- */
+.hero:not(:has(.hero-video)){
+  min-height:clamp(400px,56vh,560px);padding:160px 1.5rem 6.5rem;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='320' viewBox='0 0 700 320' fill='none' stroke='white' stroke-opacity='.17' stroke-width='1.6'%3E%3Cpath d='M0 70Q120 20 240 70T480 70T720 70'/%3E%3Cpath d='M0 120Q140 60 280 120T560 120T840 120'/%3E%3Cpath d='M0 170Q100 110 220 170T460 170T700 170'/%3E%3Cpath d='M0 220Q150 160 300 220T600 220T900 220'/%3E%3Cpath d='M0 270Q110 215 230 270T470 270T710 270'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse at 15% 100%,rgba(255,190,110,.4),transparent 55%),
+    linear-gradient(160deg,#2f6fa3 0%,#4a93cc 100%);
+  background-size:700px 320px,auto,auto;background-position:center bottom,0 0,0 0;
+}
+.hero:not(:has(.hero-video)) h1{font-size:clamp(2.4rem,6.2vw,4.8rem)}
+
+/* ---------- Stemmi dei comuni: appesi con lo scotch ---------- */
+.stemmi-container{gap:1.6rem;padding-top:.6rem}
+.stemma-comune{
+  position:relative;padding:1.4rem 1rem 1.1rem;border:7px solid #fff;border-radius:2px;background:var(--carta-chiara);
+  transform:rotate(var(--r,0deg));
+}
+.stemma-comune:nth-child(3n+1){--r:-1.3deg}.stemma-comune:nth-child(3n+2){--r:1deg}.stemma-comune:nth-child(3n){--r:-.5deg}
+.stemma-comune::before{
+  content:"";position:absolute;z-index:2;top:-16px;left:50%;width:70px;height:24px;margin-left:-35px;
+  background:var(--nastro);transform:rotate(calc(var(--r,0deg)*-2 + 2deg));box-shadow:0 2px 4px rgba(60,40,10,.15);
+}
+.stemma-comune:hover,.stemma-comune:focus-visible{transform:rotate(0) translateY(-5px);border-color:#fff}
+.stemma-comune span{color:var(--blu-notte)}
