@@ -1445,9 +1445,12 @@ section h2::after{
 }
 .hero h1{font-size:clamp(2.9rem,8.2vw,7rem);line-height:.96;letter-spacing:-.04em;text-shadow:0 4px 30px rgba(0,0,0,.35)}
 .hero h1 em{
-  font-style:italic;font-weight:400;color:#ffe9b8;
-  text-decoration:underline wavy rgba(255,233,184,.7);text-decoration-thickness:3px;text-underline-offset:.1em;text-decoration-skip-ink:none;
+  display:inline-block;position:relative;font-style:italic;font-weight:400;color:#fff4d6;padding:0 .04em .06em;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 14' preserveAspectRatio='none'%3E%3Cpath fill='%23ffd07a' fill-opacity='.8' d='M2 9C50 4 120 6 198 3C197 5 194 6.500 189 7.500C120 12 50 12.500 2 12Z'/%3E%3C/svg%3E") no-repeat 0 94%/100% .3em;
+  animation:pennello .9s cubic-bezier(.6,0,.2,1) .8s both;
 }
+.hero h1 em:last-of-type{animation-delay:1.15s}
+@keyframes pennello{from{background-size:0% .3em}to{background-size:100% .3em}}
 .hero-subtitle{
   font-family:var(--mano);font-style:normal;font-size:clamp(1.5rem,3.6vw,2.4rem);color:#ffe9b8;
   transform:rotate(-1.6deg);text-shadow:0 2px 14px rgba(0,0,0,.45);margin:.8rem 0 .4rem;
@@ -1624,6 +1627,7 @@ footer a:hover{color:#ffe9b8}
 }
 @media (prefers-reduced-motion:reduce){
   .hero-content>:not(.hero-video){animation:none}
+  .hero h1 em{animation:none;background-size:100% .3em}
   .rv,.tappe::before,.tappe li::before{opacity:1 !important;transform:none !important}
   .nav-menu.active li:not(.menu-logo)::before{animation:none;opacity:1;transform:none}
 }
